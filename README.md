@@ -1,10 +1,10 @@
 # final-project
 This is the repository for my final project on GitHub.
 
-# Snowy Day
+# Cat Cafe
 
 ## Repository
-[<Link to your project's public GitHub repository>](https://github.com/Alondra339165/final-project.git)
+[[[<Link to your project's public GitHub repository>]([https://github.com/Alondra339165/final-project.git)](https://github.com/Alondra339165/My-Final-Project.git)
 
 ## Description
 I want to create a cat cafe simulator using Turtle. It will include a cafe and cozy scenery with different cats lounging around the area with furniture and decorations. I want the user to be able to interact with the cats as well. 
