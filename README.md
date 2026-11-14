@@ -1,44 +1,43 @@
-# My-Final-Project
+# final-project
 This is the repository for my final project on GitHub.
 
 # Snowy Day
 
 ## Repository
-https://github.com/Alondra339165/My-Final-Project.git
+[<Link to your project's public GitHub repository>](https://github.com/Alondra339165/final-project.git)
 
 ## Description
-I want to create an artwork of one of my favorite characters in the snow. I want it to be simple yet cute.
+I want to create a cat cafe simulator using Turtle. It will include a cafe and cozy scenery with different cats lounging around the area with furniture and decorations. I want the user to be able to interact with the cats as well. 
 
 ## Features
 - Feature 1
-	- My favorite character, Chiikawa. I plan to execute this using Turtle.
+	- A Cafe scenery with different kinds of furniture and decorations filling the place.
 - Feature 2
-	- A snowy scenic background with a hill of snow. I will also execute this by using Turtle coding.
+	- Adding different animated cats around the area, making sure they’re all unique.
 - Feature N 
-	- Snowfall that will add to the winter aesthetic of the artwork. I will be using the points I made while creating the digital/matrix rain.
+	- Letting users interact with the cats by clicking on them as well as possibly adding a day and night mode.
 
 ## Challenges
-- I will need to look more into Turtle coding to help me make the character as well as the snowy background.
-- I will need to research more into how to make digital rain and give it different shapes, as well as make it clear it is snowy.
+- A challenge I will face will be adding different decor and furniture and making sure it looks pleasant for the user and not too overwhelming, as well as not too complicated.
+- Another challenge I will face will be the mouse interactions. I think being able to click on the cats without it bugging out will be a bit difficult for me.
 
 ## Outcomes
 Ideal Outcome:
-- The ideal outcome is for an artwork of my favorite character, Chiikawa, to be in a snowy scenic location with snow falling. It is meant to have a winter vibe to it and for the character and snow to be seen clearly.
+- Create an interactive cat cafe where users can click and play with cats as well as enjoy the scenic view in the day and night modes.
 
 Minimal Viable Outcome:
-- A minimal outcome I would like is for there to be a scenic, snowy place with falling snow. While things may not be perfect, I at least want snow to be falling.
+- Create a cat cafe with animations for each cat and show the day and night modes.
 
 ## Milestones
 
 - Week 1
-  1. Base background
-  2. Add Snow scenery
+  1. Create a cat cafe with furniture and decor
+  2. Add different species of cats
 
 - Week 2
-  1. Add character
-  2. Begin snowfall code
+  1. Add cat animations
+  2. Add cat interactions
 
 - Week N (Final)
-  1. Finish snowfall code
-  2. Testing
-
+  1. Add a day and night mode for the cafe
+  2. Fix any bugs 
